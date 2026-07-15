@@ -1,0 +1,11 @@
+jupyterlab>=4.4,<5
+matplotlib>=3.10,<4
+numpy>=2.2,<3
+openpyxl>=3.1,<4
+pandas>=2.2,<3
+plotly>=6.1,<7
+pmdarima>=2.0,<3
+prophet>=1.1,<2
+scikit-image>=0.25,<1
+scikit-learn>=1.6,<2
+statsmodels>=0.14,<1
